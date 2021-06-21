@@ -1,5 +1,41 @@
 Welcome to the goodReads-clone-music wiki!
-# First Group Wiki.doc
+# MVP List 
+ 
+1. New account creation , log in , log out , demo log in
+* user can sign up , log in , log out
+* Demo login, take a tour button
+* User's can't use certain features /Ex albums can't be save / post reviews ( only view )
+* logged in users are directed to their profile page 
+> includes their saved albums / reviews / 
+> has a past listened too list  / future music to listen too list  / 
+> when user is logged out sent home page
+
+2. Home Page
+*Top albums list
+* Genre selection search bar // Bonus 
+* search bar ( tbd ) // Bonus
+* show random reviews of albums with album pics and info 
+
+3. Reviews
+* all users can view reviews 
+*Logged in users can leave reviews / edit and delete their own reviews / 
+
+
+4. Liking post/reviews
+* All users can view how many likes an albums has 
+* Logged in Users can add/remove own likes 
+
+5. Selected Album Page
+* Each album will have its own home page consisting of reviews , likes , add to album shelf , data , etc..
+
+6. User Album Shelf
+* has future music to listen to list
+* has past listened to music list 
+* list of albums
+* list of own reviews and Likes 
+
+
+
 
 
 
