@@ -43,6 +43,7 @@ Welcome to the GoodTunes wiki!
 * list of own reviews and Likes 
 * able to add/edit/delete reviews and likes
 >>( optional hover experience where user hovers over album and addition button will be shown ) 
+>>( option : include a star rating system 1-10 ) 
 
 
 
