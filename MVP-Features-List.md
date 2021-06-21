@@ -11,11 +11,13 @@ Welcome to the GoodTunes wiki!
 > when user is logged out sent home page
 
 2. Home Page
-*Top albums list
+* Top albums list organized by Number of likes 
 * Genre selection search bar // Bonus 
 * search bar ( tbd ) // Bonus
 * show random reviews of albums with album pics and info 
 * finds your next best listen
+* ( optional most owned / most liked :  tracks the amount of times an album has been added/liked to a shelf )
+
 
 3. Reviews
 * all users can view reviews 
