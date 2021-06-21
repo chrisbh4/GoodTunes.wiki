@@ -47,8 +47,10 @@ REVIEWS / LIKES
 7.ALBUM SHELF
 * plus button that will add specified album into users album shelf
  2. Deleting a album
+>> Delete button shown in the user's album shelf 
  3. Album status ( have listened , will listen )
- 4. 
+* Icon (headphones , speaker , check-mark )  that shows if it has been listened too or not 
+ 
 
 
 
