@@ -12,13 +12,8 @@ Welcome to the GoodTunes wiki!
 
 2. Home Page
 * Top albums list organized by Number of likes 
-* Genre selection search bar // Bonus 
-* search bar ( tbd ) // Bonus
 * show random reviews of albums with album pics and info 
 * finds your next best listen
-* ( optional most owned / most liked :  tracks the amount of times an album has been added/liked to a shelf )
->>( optional hover experience where user hovers over album and addition button will be shown ) 
->>( optional be able to add a like or review from the home page )
 
 3. Reviews
 * all users can view reviews 
@@ -41,9 +36,16 @@ Welcome to the GoodTunes wiki!
 * has past listened to music list  - checkbox 
 * list of albums
 * list of own reviews and Likes 
-* able to add/edit/delete reviews and likes
->>( optional hover experience where user hovers over album and addition button will be shown ) 
->>( option : include a star rating system 1-10 ) 
+* able to add/edit/delete reviews and likes  
+
+7. Bonus
+* ( optional hover experience where user hovers over album and addition button will be shown )
+* ( option : include a star rating system 1-10 )
+* Genre selection search bar // Bonus 
+* search bar ( tbd ) // Bonus
+* ( optional most owned / most liked :  tracks the amount of times an album has been added/liked to a shelf )
+* ( optional hover experience where user hovers over album and addition button will be shown ) 
+* ( optional be able to add a like or review from the home page )
 
 
 
