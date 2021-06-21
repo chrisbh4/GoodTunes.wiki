@@ -17,7 +17,7 @@ Welcome to the GoodTunes wiki!
 * show random reviews of albums with album pics and info 
 * finds your next best listen
 * ( optional most owned / most liked :  tracks the amount of times an album has been added/liked to a shelf )
-
+>>( optional hover experience where user hovers over album and addition button will be shown ) 
 
 3. Reviews
 * all users can view reviews 
