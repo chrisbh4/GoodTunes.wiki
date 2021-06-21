@@ -46,6 +46,7 @@ Welcome to the GoodTunes wiki!
 * ( optional most owned / most liked :  tracks the amount of times an album has been added/liked to a shelf )
 * ( optional hover experience where user hovers over album and addition button will be shown ) 
 * ( optional be able to add a like or review from the home page )
+* ( optional my favorite lyrics sections )
 
 
 
