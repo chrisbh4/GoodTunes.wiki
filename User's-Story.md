@@ -36,42 +36,56 @@ When I'm on the /signup page:
 >> So that I can easily log out to keep my information secure.
  
 REVIEWS / LIKES 
+
+1. Creating a review / like
 * As a logged in user, I want to be able to:
-> When I'm on the /albums/id page:
->> Create a review for an album.
->> Like/ Unlike an album.
-
-
-
-1. Creating a review
-* Logged in User 
-> form that holds a textarea and post button ( option : include a star rating system 1-10 ) 
->> form is shown only to logged in Users that allows users to leave a review
+> When I'm on the '/albums/id page':
+>> Create a review for an album with form and create button.
+>> Like / Unlike an album with like button.
 
 2. Viewing a review
-* All users on Home Page
->  number of reviews that appear on each album
-* All Users on Album Page
-> Show all reviews ( timestamp )
->> Logged in users will see a 'create a review' For
+* As a logged in or logged out user, I want to be able to view:
+> When I'm on the '/albums/id' page:
+>> Shows all reviews for that album (by date created)
+> When I'm on the '/' page:
+>> Shows the 5 most recent reviews by all users
 
-3. Editing / Deleting a review ( logged in only ) ( requires AJAX ) 
-* shown on User's Home Page
-* Shown on Album page 
-* Edit / Delete Button
-* Can only edit / delete user owned reviews 
+3. Editing a review
+* As a logged in user, I want to be able to edit:
+> When I'm on the '/my-albums/reviews' page:
+>> I can click 'Edit Button' for reviews created by that user
 
-5. Adding / Removing  a like ( logged in only ) ( requires AJAX )
-* likes can be seen be everyone
-* Can only like / remove likes that belong to that user  
-* shows Total amount of likes ( number can go up / down )
+4. Deleting a review
+* As a logged in user, I want to be able to delete:
+> When I'm on the '/my-albums/reviews' page:
+>> After clicking the 'Edit Button':
+>>> 'Delete Button' appears that I can click 
 
-7.ALBUM SHELF
-* plus button that will add specified album into users album shelf
- 2. Deleting a album
->> Delete button shown in the user's album shelf 
- 3. Album status ( have listened , will listen )
-* Icon (headphones , speaker , check-mark )  that shows if it has been listened too or not 
+ALBUM SHELF
+
+1. Adding a album to shelf
+* As a logged in user, I want to be able to add an album to shelf:
+> When I'm on the '/' page:
+>> I can click '+ Button' to add album
+
+2. Viewing a album in shelf
+* As a logged in user, I want to be able to view album in shelf:
+> When I'm on '/my-albums' page:
+>> I can click album image and be redirected to '/albums/id' page.
+
+3. Deleting a album from shelf
+* As a logged in user, I want to be able to delete an album from shelf:
+> When I'm on '/my-albums' page:
+>> I can click 'Delete Button' to delete album from shelf
+
+ALBUM STATUS
+
+1. Updating a album to 'Listened to'
+* As a logged in user, I want to be able to change 'Listened to' status of album:
+> When I'm on '/my-albums' page:
+>> I can click 'Listened to Button' to change 'Listened to' status
+
+
  
 
 
