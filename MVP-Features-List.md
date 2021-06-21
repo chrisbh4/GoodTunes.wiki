@@ -30,7 +30,7 @@ Welcome to the GoodTunes wiki!
 5. Selected Album Page
 * Each album will have its own home page consisting of reviews , likes , add to album shelf , data , etc..
 * track list 
-*
+*** How to order our reviews ( timeStamp )
 
 6. User Album Shelf
 * has future music to listen to list
