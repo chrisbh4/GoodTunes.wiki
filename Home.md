@@ -1,6 +1,6 @@
-Welcome to the goodReads-clone-music wiki!
+Welcome to the GoodTunes wiki!
 # MVP List 
- 
+
 1. New account creation , log in , log out , demo log in
 * user can sign up , log in , log out
 * Demo login, take a tour button
@@ -15,6 +15,7 @@ Welcome to the goodReads-clone-music wiki!
 * Genre selection search bar // Bonus 
 * search bar ( tbd ) // Bonus
 * show random reviews of albums with album pics and info 
+* finds your next best listen
 
 3. Reviews
 * all users can view reviews 
@@ -27,6 +28,8 @@ Welcome to the goodReads-clone-music wiki!
 
 5. Selected Album Page
 * Each album will have its own home page consisting of reviews , likes , add to album shelf , data , etc..
+* track list 
+*
 
 6. User Album Shelf
 * has future music to listen to list
@@ -34,7 +37,7 @@ Welcome to the goodReads-clone-music wiki!
 * list of albums
 * list of own reviews and Likes 
 
-
+7.
 
 
 
