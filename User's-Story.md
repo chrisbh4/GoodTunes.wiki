@@ -42,13 +42,10 @@ REVIEWS / LIKES
 5. Adding / Removing  a like ( logged in only ) ( requires AJAX )
 * likes can be seen be everyone
 * Can only like / remove likes that belong to that user  
-* 
-
-6. Total amount of likes
-
+* shows Total amount of likes ( number can go up / down )
 
 7.ALBUM SHELF
- 1. Adding a album
+* plus button that will add specified album into users album shelf
  2. Deleting a album
  3. Album status ( have listened , will listen )
  4. 
