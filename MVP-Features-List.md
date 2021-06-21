@@ -39,7 +39,7 @@ Welcome to the GoodTunes wiki!
 * has past listened to music list 
 * list of albums
 * list of own reviews and Likes 
-
+>>( optional hover experience where user hovers over album and addition button will be shown ) 
 
 
 
