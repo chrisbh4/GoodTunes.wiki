@@ -35,8 +35,9 @@ Welcome to the GoodTunes wiki!
 *** How to order our reviews ( timeStamp )
 
 6. User Album Shelf
-* has future music to listen to list
-* has past listened to music list 
+* tabbed order by section -Artist name , Album name , date added (owned) to shelf, has / haven't listened too section 
+* has future music to listen to list - checkbox
+* has past listened to music list  - checkbox 
 * list of albums
 * list of own reviews and Likes 
 >>( optional hover experience where user hovers over album and addition button will be shown ) 
