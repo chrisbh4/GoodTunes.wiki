@@ -19,7 +19,8 @@ Welcome to the GoodTunes wiki!
 
 3. Reviews
 * all users can view reviews 
-*Logged in users can leave reviews / edit and delete their own reviews / 
+*Logged in users can leave reviews 
+>  edit and delete their own reviews 
 
 
 4. Liking post/reviews
@@ -36,8 +37,6 @@ Welcome to the GoodTunes wiki!
 * has past listened to music list 
 * list of albums
 * list of own reviews and Likes 
-
-7.
 
 
 
