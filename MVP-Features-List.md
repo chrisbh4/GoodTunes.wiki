@@ -1,7 +1,7 @@
 Welcome to the GoodTunes wiki!
 # MVP List 
 
-1. New account creation , log in , log out , demo log in
+1. New Authentication creation , log in , log out , demo log in
 * user can sign up , log in , log out
 * Demo login, take a tour button
 * User's can't use certain features /Ex albums can't be save / post reviews ( only view )
