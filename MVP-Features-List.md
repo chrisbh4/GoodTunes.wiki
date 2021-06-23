@@ -35,13 +35,13 @@ Welcome to the GoodTunes wiki!
 * list of own reviews
 * able to add/edit/delete reviews
 
-7. Bonus
-* ( optional hover experience where user hovers over album and addition button will be shown )
-* ( option : include a star rating system 1-10 )
+Bonus
+* ( optional hover experience where a user hovers over album and addition button will be shown )
+* ( option: include a star rating system 1-10 )
 * Genre selection search bar // Bonus 
-* search bar ( tbd ) // Bonus
-* ( optional most owned / most liked :  tracks the amount of times an album has been added/liked to a shelf )
-* ( optional hover experience where user hovers over album and addition button will be shown ) 
+* search bar ( TBD ) // Bonus
+* ( optional most owned / most liked:  tracks the number of times an album has been added/liked to a shelf )
+* ( optional hover experience where a user hovers over album and addition button will be shown ) 
 * ( optional be able to add a like or review from the home page )
 * ( optional my favorite lyrics sections )
 
