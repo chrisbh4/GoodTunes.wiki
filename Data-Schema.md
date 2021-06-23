@@ -7,7 +7,7 @@
 
 # Shelfs // joins table
 | Column Name |  Data Type |   Details     |
-|-------------|------------|---------------|
+|:-----------:|:----------:|:-------------:|
 | id          | integer    | not null , PK |
 | user_id     | integer    | not null, FK  |
 | album_id    | integer    | not null ,FK  |
