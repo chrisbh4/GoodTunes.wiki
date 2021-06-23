@@ -11,7 +11,7 @@ Welcome to the GoodTunes wiki!
 > when user is logged out sent home page
 
 2. Home Page
-* Top albums list organized by Number of likes 
+* Top albums list organized by Number of owners 
 * show random reviews of albums with album pics and info 
 * finds your next best listen
 
@@ -20,23 +20,18 @@ Welcome to the GoodTunes wiki!
 *Logged in users can leave reviews 
 >  edit and delete their own reviews 
 
-
-4. Liking post/reviews
-* All users can view how many likes an albums has 
-* Logged in Users can add/remove own likes 
-
-5. Selected Album Page
+4. Selected Album Page
 * Each album will have its own home page consisting of reviews , likes , add to album shelf , data , etc..
 * track list 
 *** How to order our reviews ( timeStamp )
 
-6. User Album Shelf
+5. User Album Shelf
 * tabbed order by section -Artist name , Album name , date added (owned) to shelf, has / haven't listened too section 
 * has future music to listen to list - checkbox
 * has past listened to music list  - checkbox 
 * list of albums
-* list of own reviews and Likes 
-* able to add/edit/delete reviews and likes  
+* list of own reviews
+* able to add/edit/delete reviews
 
 7. Bonus
 * ( optional hover experience where user hovers over album and addition button will be shown )
