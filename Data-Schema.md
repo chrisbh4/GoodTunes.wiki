@@ -4,7 +4,7 @@
 | id              | integer    | not null, PK |
 | username        | string     | not null     |
 | Hashed Password | string     | not null     |
-* Username: Unique :true 
+* Username: Unique : true 
 
 # Shelfs // joins table
 | Column Name |  Data Type |   Details     |
@@ -24,7 +24,7 @@
 |     songs    | string (optional: new table ) |   not null   |
 |     genre    |             string            |   not null   |
 |  owner_count |            integer            |   not null   |
-Owner_count default value is zero ( 0 ), 
+* Owner_count default value is zero ( 0 ), 
 
 # Reviews
 | Column Name  | Data Type  |    Details   |
