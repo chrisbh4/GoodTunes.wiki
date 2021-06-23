@@ -35,13 +35,12 @@ When I'm on the /signup page:
 >> I can log out of my account and be redirected to home page displaying Most Liked Albums and Reviews.
 >> So that I can easily log out to keep my information secure.
  
-REVIEWS / LIKES 
+REVIEWS
 
-1. Creating a review / like
+1. Creating a review
 * As a logged in user, I want to be able to:
 > When I'm on the '/albums/id page':
 >> Create a review for an album with form and create button.
->> Like / Unlike an album with like button.
 
 2. Viewing a review
 * As a logged in or logged out user, I want to be able to view:
