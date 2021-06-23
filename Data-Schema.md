@@ -5,7 +5,7 @@
 | username        | string     | not null     |
 | Hashed Password | string     | not null     |
 
-#Shelfs // joins table
+# Shelfs // joins table
 | Column Name |  Data Type |   Details     |
 |-------------|------------|---------------|
 | id          | integer    | not null , PK |
@@ -13,7 +13,7 @@
 | album_id    | integer    | not null ,FK  |
 | listened_to | boolean    | not null      |
 
-#Albums
+# Albums
 | Column Name | Data Type  | Details       |
 |-------------|------------|---------------|
 | id          | integer    | not null , PK |
@@ -21,7 +21,7 @@
 | album_id    | integer    | not null ,FK  |
 | listened_to | boolean    | not null      |
 
-#Reviews
+# Reviews
 | Column Name  | Data Type  |    Details   |
 |:------------:|:----------:|:------------:|
 |      id      |   integer  | not null, PK |
