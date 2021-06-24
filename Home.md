@@ -4,7 +4,7 @@ This example will be based off of [GoodReads].
 
 GoodTunes, a [GoodReads] clone, is a music discovery and management application that:
   * Allows users to publicly share album reviews that can be viewed by others.
-  * Users can "Own" albums into their own user database and organize them into custom-labeled shelves.
+  * Users can "Own" albums into their user database and organize them into custom-labeled shelves.
   * Albums can be noted as listened to or not listened to yet.
   * Helps users "find their next best listen."
 
