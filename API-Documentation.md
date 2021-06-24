@@ -4,13 +4,21 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Reviews
 
-* A logged in user may delete one of their own Reviews, removing it from the list of visible Reviews without causing a refresh/redirect.
-
+* A logged-in user may view, add, delete or edit one of their own Reviews, removing it from the list of visible Reviews without causing a refresh/redirect.
+  * `GET /api/reviews/:id`
+  * `POST /api/reviews/:id`
+  * `PUT /api/reviews/:id`
   * `DELETE /api/reviews/:id`
 
-## Own
+## Album Shelf - Owning an album
 
-* A logged in user can own or un-own an Album with visible confirmation without causing a refresh/redirect.
+* A logged-in user can own or un-own an Album with visible confirmation without causing a refresh/redirect.
   
-  * `POST /api/shelf/album/:id/owns`
-  * `DELETE /api/shelf/album/:id/owns`
+  * `POST /api/album/:id/owns`
+  * `DELETE /api/album/:id/owns`
+
+## Listened to
+
+* A logged-in user can mark an album as listened to with visible confirmation without causing a refresh/redirect.
+
+  * `PUT /api/album/:id/`
