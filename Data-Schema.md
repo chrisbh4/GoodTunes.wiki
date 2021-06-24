@@ -48,6 +48,6 @@
 |:-----------:|:---------:|:-------------:|
 |      id     |  integer  | not null , PK |
 |   trackNum  |  integer  |   not null    |
-|   albumId   | integer   | not null , FK |
 |    title    |   string  |    not null   |
+|   albumId   | integer   | not null , FK |
 * albumId references Albums 
