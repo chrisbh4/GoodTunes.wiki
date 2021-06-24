@@ -21,7 +21,6 @@
 |      id      |            integer            | not null ,PK |
 |     title    |             string            |   not null   |
 |    artist    |             string            |   not null   |
-|     songs    | string (optional: new table ) |   not null   |
 |   genreId    |            integer            |  not null,FK |
 |  ownerCount  |            integer            |   not null   |
 |  releaseDate |            integer            |   not null   |
