@@ -46,49 +46,55 @@
 ### Creating a review
 * As a logged in user, I want to be able to:
   * When I'm on the '/albums/id page':
-    * Create a review for an album with form and create button.
+    * I can create a review for an album with form and create button.
 
 ### Viewing a review
 * As a logged in or logged out user, I want to be able to view:
   * When I'm on the '/albums/id' page:
-    * Shows all reviews for that album (by date created)
+    * I can see all reviews for that album (by date created)
   * When I'm on the '/' page:
-    * Shows the 5 most recent reviews by all users
+    * I can see the 5 most recent reviews by all users
 
 ### Editing a review
 * As a logged in user, I want to be able to edit:
   * When I'm on the '/my-albums/reviews' page:
-    * I can click 'Edit Button' for reviews created by that user
+    * I can click 'Edit Button':
+      * So that I can edit one of my reviews
 
 ### Deleting a review
 * As a logged in user, I want to be able to delete:
   * When I'm on the '/my-albums/reviews' page:
     * After clicking the 'Edit Button':
-      * 'Delete Button' appears that I can click 
+      * 'Delete Button' appears:
+        * So that I can delete my review
 
 ## ALBUM SHELF
 
 ### Adding a album to shelf
 * As a logged in user, I want to be able to add an album to shelf:
   * When I'm on the '/' page:
-    * I can click '+ Button' to add album
+    * I can click '+ Button' to add album:
+      * So that I can add an album to my shelf
 
 ### Viewing a album in shelf
 * As a logged in user, I want to be able to view album in shelf:
   * When I'm on '/my-albums' page:
-    * I can click album image and be redirected to '/albums/id' page.
+    * I can click album image and be redirected to '/albums/id' page:
+      * So that I can view the selected album
 
 ### Deleting a album from shelf
 * As a logged in user, I want to be able to delete an album from shelf:
   * When I'm on '/my-albums' page:
-    * I can click 'Delete Button' to delete album from shelf
+    * I can click 'Delete Button'
+      * So that I can delete an album from my shelf
 
 ## ALBUM STATUS
 
 ### Updating a album to 'Listened to'
 * As a logged in user, I want to be able to change 'Listened to' status of album:
   * When I'm on '/my-albums' page:
-    * I can click 'Listened to Button' to change 'Listened to' status
+    * I can click 'Listened to Button':
+      * So that I can change the status of an album in my shelf to 'Listened to'
 
 
  
