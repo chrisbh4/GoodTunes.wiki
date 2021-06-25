@@ -19,8 +19,9 @@
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            | not null ,PK |
-|     title    |             string            |   not null   |
-|    artist    |             string            |   not null   |
+|     name     |            string             |   not null   |
+|     title    |            string             |   not null   |
+|    artist    |            string             |   not null   |
 |   genreId    |            integer            |  not null,FK |
 |  ownerCount  |            integer            |   not null   |
 |  releaseDate |            integer            |   not null   |
