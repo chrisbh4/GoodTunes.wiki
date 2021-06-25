@@ -43,8 +43,8 @@ This page displays all albums. a logged in user can select each album and go to 
 This page displays an individual Album with associated =reviews and saves, as well as a navigation bar with login/signup or logout buttons.  Logged in users can save the album and add it to their shelf.
 
 * `GET /albums/:id`
-* `POST /albums/:id/shelves/:name`
-* `DELETE /albums/:id/shelves/:name`
+* `POST /albums/:id/shelves/:id`
+* `DELETE /albums/:id/shelves/:id`
 
 
 ## `/reviews/albums/:id`
@@ -62,13 +62,11 @@ This page displays the reviews for an individual Album. This will also display a
 this page displays all the shelves for a logged in user. As well as a navigation bar. The user can then click on the shelf to go to that shelves page.
 
 * `GET /shelves`
+* `POST /shelves`
 
 
-## `/shelves/:name`
+## `/shelves/:id`
 
 this page displays one shelf for a logged in user. A user can delete and add to their shelf here. As well as a navigation bar.
 
-* `GET /shelves/:name`
-* `POST /shelves/:name`
-* `PUT /shelves/:name`
-* `DELETE /shelves/:name`
+* `GET /shelves/:id`
