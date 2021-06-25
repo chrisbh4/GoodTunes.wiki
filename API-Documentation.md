@@ -6,8 +6,8 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged-in User can create , edit , delete an Album shelf with visible confirmation without causing a refresh/redirect
   * `GET  /api/shelves/new`
   * `POST /api/shelves/new`
-  * `PUT /api/shelves/:name`
-  * `DELETE /api/shelves/:name`
+  * `PUT /api/shelves/:id`
+  * `DELETE /api/shelves/:id`
 
 ## Album Shelf - Owning an album
 
