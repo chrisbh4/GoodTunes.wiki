@@ -9,7 +9,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `DELETE /api/shelves/:id`
 
 ## Album Shelf - Owning an album
-* A logged-in user can own or un-own an Album with visible confirmation without causing a refresh/redirect.
+* A logged-in user can own or un-own an Album (create a new entry in the albumList) with visible confirmation without causing a refresh/redirect.
   * `POST /api/shelves/:id/albums/:album-id/owns`
   * `DELETE /api/shelves/:id/albums/:album-id/owns`
 
