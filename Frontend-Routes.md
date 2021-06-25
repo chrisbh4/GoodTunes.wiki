@@ -20,24 +20,22 @@ This page displays a signup form.
 
 ## `/`
 
-This page displaces the ten most recent reviews, and ten randomly selected albums. This page also displays a navigation bar with login/signup or logout buttons. 
+This page displaces the ten most recent reviews, and ten randomly selected albums. This page also displays a navigation bar with login/signup or logout buttons. Each album also is linked to their album page. 
 
 * `GET /`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
 
-## `/fauxtweets`
+## `/albums`
 
-This page displays a form with which a logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
+This page displays all albums. a logged in user can select each album and go to its page, as well as a navigation bar with login/signup or logout buttons.
 
-* `POST /fauxtweets`
+* `GET /albums`
 
-## `/fauxtweets/:id`
+## `/Albums/:id`
 
-This page displays individual FauxTweets with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the FauxTweet, this page also displays an update and delete button.  Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments.  The logged in owners of those FauxComments can update or delete them.
+This page displays an individual Album with associated =reviews and saves, as well as a navigation bar with login/signup or logout buttons.  Logged in users can save the album and add a review on this page.  The logged in owners of review owner can update or delete them.
 
-* `GET /fauxtweets/:id`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
-* `POST /fauxtweets/:id/fauxcomments`
-* `DELETE /fauxtweets/:id/fauxcomments`
+* `GET /album/:id`
+* `POST /album/:id/save`
+* `DELETE /album/:id/save`
+* `POST /album/:id/reviews`
+* `DELETE /album/:id/reviews`
