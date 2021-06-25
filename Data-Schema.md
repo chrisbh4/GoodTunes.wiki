@@ -12,9 +12,16 @@
 |   id        | integer    | not null , PK |
 |  name       | string     | not null      |
 | userId      | integer    | not null, FK  |
+* userId references Users 
+
+# AlbumLists ( joins table )
+| Column Name |  Data Type |   Details     |
+|:-----------:|:----------:|:-------------:|
+|   id        | integer    | not null , PK |
+|  shelfId    | integer    | not null, FK  |
 | albumId     | integer    | not null ,FK  |
 | listenedTo  | boolean    | not null      |
-* userId references Users , albumId references Albums , listenedTo default to false
+* albumId references Albums , listenedTo default to false
 
 # Albums
 | Column Name  |           Data Type           |    Details   |
