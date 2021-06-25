@@ -57,13 +57,13 @@
 
 ### Editing a review
 * As a logged in user, I want to be able to edit:
-  * When I'm on the '/my-albums/reviews' page:
+  * When I'm on the '/shelves/reviews' page:
     * I can click 'Edit Button':
       * So that I can edit one of my reviews
 
 ### Deleting a review
 * As a logged in user, I want to be able to delete:
-  * When I'm on the '/my-albums/reviews' page:
+  * When I'm on the '/shelves/reviews' page:
     * After clicking the 'Edit Button':
       * 'Delete Button' appears:
         * So that I can delete my review
@@ -72,7 +72,7 @@
 
 ### Creating a album to shelf
 * As a logged in user, I want to be able to create an album shelf:
-  * When I'm on the '/my-albums' page:
+  * When I'm on the '/shelves' page:
     * I can click 'Add shelf' and add a shelf 'name':
       * So that I can add a new shelf to 'My Albums' page
 
@@ -84,13 +84,13 @@
 
 ### Viewing a album in shelf
 * As a logged in user, I want to be able to view album in shelf:
-  * When I'm on '/my-albums' page:
+  * When I'm on '/shelves' page:
     * I can click album image and be redirected to '/albums/id' page:
       * So that I can view the selected album
 
 ### Deleting a album from shelf
 * As a logged in user, I want to be able to delete an album from shelf:
-  * When I'm on '/my-albums' page:
+  * When I'm on '/shelves' page:
     * I can click 'Delete Button'
       * So that I can delete an album from my shelf
 
@@ -98,7 +98,7 @@
 
 ### Updating a album to 'Listened to'
 * As a logged in user, I want to be able to change 'Listened to' status of album:
-  * When I'm on '/my-albums' page:
+  * When I'm on '/shelves' page:
     * I can click 'Listened to Button':
       * So that I can change the status of an album in my shelf to 'Listened to'
 
