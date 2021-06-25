@@ -17,3 +17,6 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged-in user can mark an album as listened to with visible confirmation without causing a refresh/redirect.
  * `PUT /api/albumsList/:id/listenedTo`
+
+//Bonus
+* add API routes for reviews
