@@ -38,18 +38,20 @@ This page displays all albums. a logged in user can select each album and go to 
 
 
 
-## `/Albums/:id`
+## `/albums/:id`
 
 This page displays an individual Album with associated =reviews and saves, as well as a navigation bar with login/signup or logout buttons.  Logged in users can save the album and add a review on this page.  The logged in owners of review owner can update or delete them.
 
 * `GET /album/:id`
 * `POST /album/:id/save`
 * `DELETE /album/:id/save`
+
+
+## `/reviews/albums/:id`
+
+This page displays the reviews for an individual Album. This will also display a navigation bar with login/signup or logout buttons, as well as a button to go back to the album page. Logged in uses can add reviews as well as update or delete their own reviews.
+
+* `GET /reviews/albums/:id`
 * `POST /album/:id/reviews`
 * `PUT /album/:id/reviews`
 * `DELETE /album/:id/reviews`
-
-
-## `/Albums/:id/reviews`
-
-This page displays the reviews for an individual Album. This will also display a navigation bar with login/signup or logout buttons, as well as a button to go back to the album page. 
