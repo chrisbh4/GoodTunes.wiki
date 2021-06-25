@@ -52,6 +52,6 @@ This page displays an individual Album with associated =reviews and saves, as we
 This page displays the reviews for an individual Album. This will also display a navigation bar with login/signup or logout buttons, as well as a button to go back to the album page. Logged in uses can add reviews as well as update or delete their own reviews.
 
 * `GET /reviews/albums/:id`
-* `POST /album/:id/reviews`
-* `PUT /album/:id/reviews`
-* `DELETE /album/:id/reviews`
+* `POST /reviews/albums/:id`
+* `PUT /reviews/:id/albums/:id`
+* `DELETE /reviews/:id/albums/:id`
