@@ -9,6 +9,8 @@ This page displays a log in form
 * `GET /login`
 * `POST /login`
 
+
+
 ## `/signup`
 
 This page displays a signup form.
@@ -18,17 +20,23 @@ This page displays a signup form.
 * `GET /signup`
 * `POST /signup`
 
+
+
 ## `/`
 
 This page displaces the ten most recent reviews, and ten randomly selected albums. This page also displays a navigation bar with login/signup or logout buttons. Each album also is linked to their album page. 
 
 * `GET /`
 
+
+
 ## `/shelves`
 
 This page displays all albums. a logged in user can select each album and go to its page, as well as a navigation bar with login/signup or logout buttons.
 
 * `GET /albums`
+
+
 
 ## `/Albums/:id`
 
