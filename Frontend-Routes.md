@@ -53,15 +53,15 @@ This page displays the reviews for an individual Album. This will also display a
 
 * `GET /reviews/albums/:id`
 * `POST /reviews/albums/:id`
-* `PUT /reviews/:id/albums/:id`
-* `DELETE /reviews/:id/albums/:id`
+* `PUT /reviews/:id`
+* `DELETE /reviews/:id`
 
 
 ## `/shelves`
 
 this page displays all the shelves for a logged in user. As well as a navigation bar. The user can then click on the shelf to go to that shelves page.
 
-* `GET /shelves`
+* `GET /shelves/users/:id`
 
 
 ## `/shelves/:id`
