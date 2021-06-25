@@ -10,6 +10,7 @@
 | Column Name |  Data Type |   Details     |
 |:-----------:|:----------:|:-------------:|
 |   id        | integer    | not null , PK |
+|  name       | string     | not null      |
 | userId      | integer    | not null, FK  |
 | albumId     | integer    | not null ,FK  |
 | listenedTo  | boolean    | not null      |
@@ -19,7 +20,6 @@
 | Column Name  |           Data Type           |    Details   |
 |:------------:|:-----------------------------:|:------------:|
 |      id      |            integer            | not null ,PK |
-|     name     |            string             |   not null   |
 |     title    |            string             |   not null   |
 |    artist    |            string             |   not null   |
 |   genreId    |            integer            |  not null,FK |
