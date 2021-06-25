@@ -42,9 +42,9 @@ This page displays all albums. a logged in user can select each album and go to 
 
 This page displays an individual Album with associated =reviews and saves, as well as a navigation bar with login/signup or logout buttons.  Logged in users can save the album and add it to their shelf.
 
-* `GET /album/:id`
-* `POST /album/:id/shelves/:name`
-* `DELETE /album/:id/shelves/:name`
+* `GET /albums/:id`
+* `POST /albums/:id/shelves/:name`
+* `DELETE /albums/:id/shelves/:name`
 
 
 ## `/reviews/albums/:id`
