@@ -73,7 +73,7 @@
 ### Creating a album to shelf
 * As a logged in user, I want to be able to create an album shelf:
   * When I'm on the '/my-albums' page:
-    * I can click 'Add shelf':
+    * I can click 'Add shelf' and add a shelf 'name':
       * So that I can add a new shelf to 'My Albums' page
 
 ### Adding a album to shelf
