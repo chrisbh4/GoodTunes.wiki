@@ -24,7 +24,7 @@ This page displaces the ten most recent reviews, and ten randomly selected album
 
 * `GET /`
 
-## `/albums`
+## `/shelves`
 
 This page displays all albums. a logged in user can select each album and go to its page, as well as a navigation bar with login/signup or logout buttons.
 
@@ -38,4 +38,5 @@ This page displays an individual Album with associated =reviews and saves, as we
 * `POST /album/:id/save`
 * `DELETE /album/:id/save`
 * `POST /album/:id/reviews`
+* `PUT /album/:id/reviews`
 * `DELETE /album/:id/reviews`
