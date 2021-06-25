@@ -21,7 +21,7 @@
 |  shelfId    | integer    | not null, FK  |
 | albumId     | integer    | not null ,FK  |
 | listenedTo  | boolean    | not null      |
-* albumId references Albums , listenedTo default to false
+* albumId references Albums , listenedTo default to false, shelfId references shelfs
 
 # Albums
 | Column Name  |           Data Type           |    Details   |
