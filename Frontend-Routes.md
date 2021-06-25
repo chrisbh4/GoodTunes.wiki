@@ -64,11 +64,11 @@ this page displays all the shelves for a logged in user. As well as a navigation
 * `GET /shelves`
 
 
-## `/shelf/:name`
+## `/shelves/:name`
 
 this page displays one shelf for a logged in user. A user can delete and add to their shelf here. As well as a navigation bar.
 
-* `GET /shelf/:name`
-* `POST /shelf/:name`
-* `PUT /shelf/:name`
-* `DELETE /shelf/:name`
+* `GET /shelves/:name`
+* `POST /shelves/:name`
+* `PUT /shelves/:name`
+* `DELETE /shelves/:name`
