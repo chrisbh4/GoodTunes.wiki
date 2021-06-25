@@ -70,5 +70,5 @@ this page displays one shelf for a logged in user. A user can delete and add to 
 
 * `GET /shelf/:name`
 * `POST /shelf/:name`
-* `PUT /shelf/:name/album/:id`
-* `DELETE /shelf/:name/album/:id`
+* `PUT /shelf/:name`
+* `DELETE /shelf/:name`
