@@ -32,7 +32,7 @@
 |   genreId    |            integer            |  not null,FK |
 |  ownerCount  |            integer            |   not null   |
 |  releaseDate |            integer            |   not null   |
-|    imgSrc    |            string             |   not null   |
+|    imgSrc    |             text              |   not null   |
 * ownerCount default value is zero ( 0 ), genreId references Genres
 
 # Reviews
