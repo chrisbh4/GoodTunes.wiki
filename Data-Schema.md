@@ -44,6 +44,7 @@
 |    albumId   |   integer  | not null ,FK |
 |    userId    |   integer  | not null, FK |
 * albumId references Albums , userId references Users
+* rating: min = 0, max = 10
 
 # Genres 
 | Column Name  |  Data type  |    Details   |
