@@ -6,7 +6,7 @@
 | hashedPassword  | string     | not null     |
 * username : Unique : true 
 
-# Shelfs ( joins table )
+# Shelves
 | Column Name |  Data Type |   Details     |
 |:-----------:|:----------:|:-------------:|
 |   id        | integer    | not null , PK |
@@ -40,6 +40,7 @@
 |:------------:|:----------:|:------------:|
 |      id      |   integer  | not null, PK |
 |    comment   |   string   |   not null   |
+|    rating    |   integer  |              |
 |    albumId   |   integer  | not null ,FK |
 |    userId    |   integer  | not null, FK |
 * albumId references Albums , userId references Users
