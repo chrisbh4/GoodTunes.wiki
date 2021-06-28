@@ -35,7 +35,7 @@
 |    imgSrc    |             text              |   not null   |
 * ownerCount default value is zero ( 0 ), genreId references Genres
 
-# Reviews
+# Reviews ( joins table )
 | Column Name  | Data Type  |    Details   |
 |:------------:|:----------:|:------------:|
 |      id      |   integer  | not null, PK |
